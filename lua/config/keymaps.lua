@@ -1,9 +1,10 @@
 -- lua/config/keymaps.lua
 
 local map = vim.api.nvim_set_keymap
-    
+
 -- Basic functions
 map("n", "<leader>fn", "<cmd>enew<cr>", { desc = "New File" })
+map("i", "jk<cr>", "<Esc>", { desc = "Exit insert mode" })
 
 -- Window management
 map("n", "<leader>sv", "<cmd>vsplit<cr>", { desc = "Split vertical" })
@@ -32,10 +33,18 @@ map("n", "<leader>ms", "<cmd>Mason<cr>", { desc = "Open Mason" })
 
 map("n", "<leader>ff", "<cmd>Telescope find_files<cr>", { desc = "Find files" })
 map("n", "<leader>fg", "<cmd>Telescope live_grep<cr>", { desc = "Live Grep" })
-map("n", "<leader>fv", "<cmd>lua require('telescope.builtin').live_grep({ grep_open_files = true })<cr>", { desc = "Live Buffer Grep" })
+map("n", "<leader>fv", "<cmd>lua require('telescope.builtin').live_grep({ grep_open_files = true })<cr>",
+	{ desc = "Live Buffer Grep" })
 map("n", "<leader>fb", "<cmd>Telescope buffers<cr>", { desc = "Find buffers" })
 map("n", "<leader>fh", "<cmd>Telescope help_tags<cr>", { desc = "Help tags" })
 map("n", "<leader>fr", "<cmd>Telescope oldfiles<cr>", { desc = "Find recent files" })
+
+-- Copilot Chat
+map("n", "<leader>cc", "<cmd>CopilotChatToggle<cr>", { desc = "Copilot Chat Toggle" })
+map("n", "<leader>cr", "<cmd>CopilotChatReset<cr>", { desc = "Copilot Chat Reset" })
+map("n", "<leader>cm", "<cmd>CopilotChatModels<cr>", { desc = "Copilot Chat Models" })
+
+
 
 -- Fzf-lua mappings
 -- with the plugin
