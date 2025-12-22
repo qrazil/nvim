@@ -35,7 +35,7 @@ return {
                 -- Java
                 -- Formatting is usually provided by the Language Server (jdtls).
                 -- Setting lsp_format = "fallback" is the most robust way to handle it.
-                java = { lsp_format = "fallback" },
+                java = { "google-java-format", lsp_format = "fallback" },
             },
 
             -- Configure format-on-save
