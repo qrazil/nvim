@@ -1,7 +1,7 @@
 return {
 	"olimorris/codecompanion.nvim",
 	-- version = "v17.33.0",
-	enabled = false,
+	-- enabled = false,
 	opts = {},
 	dependencies = {
 		"nvim-lua/plenary.nvim",

@@ -1,7 +1,7 @@
 return {
 	"lewis6991/gitsigns.nvim",
 	event = "BufReadPre",
-	enabled = false,
+	-- enabled = false,
 	dependencies = { "nvim-lua/plenary.nvim" },
 	config = function()
 		require("gitsigns").setup({
@@ -52,7 +52,14 @@ return {
 				map("n", "<leader>hb", gs.blame_line, "View Blame")
 				map("n", "<leader>tg", gs.toggle_signs, "Toggle Signs")
 				map("n", "<leader>tw", gs.toggle_word_diff, "Toggle Word Diff")
+				map("n", "<leader>tl", gs.toggle_linehl, "Toggle Line Highlight")
 				map("n", "<leader>tb", gs.toggle_current_line_blame, "Toggle Line Blame")
+				map("n", "<leader>td", gs.toggle_deleted, "Toggle Deleted")
+				map("n", "<leader>ta", function()
+					gs.toggle_word_diff()
+					gs.toggle_linehl()
+					gs.toggle_deleted()
+				end, "Toggle All")
 				map({ "o", "x" }, "ih", ":<C-U>Gitsigns select_hunk<CR>", "Select Hunk")
 			end,
 		})

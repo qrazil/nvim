@@ -1,6 +1,6 @@
 return {
 	"neovim/nvim-lspconfig",
-	-- enabled = false,
+	enabled = false,
 	dependencies = {
 		-- Auto-install LSPs and other tools
 		{ "williamboman/mason.nvim", opts = {} },

@@ -42,15 +42,12 @@ map("n", "<leader>ms", "<cmd>Mason<cr>", { desc = "Open Mason" })
 -- map("n", "<leader>ca", "<cmd>CopilotChatModels<cr>", { desc = "AI Chat Actions" })
 
 -- CodeCompanionChat Chat
--- map("n", "<leader>cc", "<cmd>CodeCompanionChat Toggle<cr>", { desc = "AI Chat Toggle" })
--- map("n", "<leader>ca", "<cmd>CodeCompanionActions<cr>", { desc = "AI Chat Actions" })
+map("n", "<leader>cc", "<cmd>CodeCompanionChat Toggle<cr>", { desc = "AI Chat Toggle" })
+map("n", "<leader>ca", "<cmd>CodeCompanionActions<cr>", { desc = "AI Chat Actions" })
 
 -- Avante Chat
-map("n", "<leader>cc", "<cmd>AvanteToggle<cr>", { desc = "AI Chat Toggle" })
-map("n", "<leader>ca", "<cmd>AvanteModels<cr>", { desc = "AI Models Select" })
-
--- Vim fugitive
-map("n", "<leader>gg", ":G<cr>", { desc = "Open VIM fugitive" })
+-- map("n", "<leader>cc", "<cmd>AvanteToggle<cr>", { desc = "AI Chat Toggle" })
+-- map("n", "<leader>ca", "<cmd>AvanteModels<cr>", { desc = "AI Models Select" })
 
 --Buffer Manager
 map(
@@ -59,3 +56,5 @@ map(
 	"<cmd>lua require('buffer_manager.ui').toggle_quick_menu()<cr>",
 	{ desc = " Toggle Buffer Manager" }
 )
+
+vim.keymap.set("t", "<C-\\><C-]>", [[<C-\><C-n>]], { noremap = true })

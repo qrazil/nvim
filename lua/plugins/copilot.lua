@@ -29,7 +29,7 @@ return {
 	-- Copilot CMP source
 	{
 		"zbirenbaum/copilot-cmp",
-		-- enabled = false,
+		enabled = false,
 		event = "InsertEnter",
 		dependencies = { "zbirenbaum/copilot.lua" },
 		config = function()
